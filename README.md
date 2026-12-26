@@ -1,16 +1,17 @@
-## Hi there 👋
+# ¡Hola! Soy Julieta Di Meglio 👋
+🔭 Ingeniera en alimentos y analista de datos en formación: convierto mi experiencia en calidad en mejores decisiones.
 
-<!--
-**julietadimeglio/julietadimeglio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ Habilidades
 
-Here are some ideas to get you started:
+**Datos:** Power BI · SQL · Python (aprendiendo)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Calidad y seguridad alimentaria:** FSSC 22000 · BRC · IFS · ISO 9001 · Auditorías · Gestión de no conformidades · Mejora continua
+
+## 📚 Ahora
+
+Formándome como 360 Data Analyst en Unicorn Academy.
+
+## 📫 Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/julieta-di-meglio)
+- [Email] julietabelendimeglio@gmail.com
