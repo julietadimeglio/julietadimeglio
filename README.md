@@ -1,17 +1,17 @@
 # ¡Hola! Soy Julieta Di Meglio 👋
-🔭 Ingeniera en alimentos y analista de datos en formación: convierto mi experiencia en calidad en mejores decisiones.
 
-🛠️ Habilidades
+🔭 Ingeniera en Alimentos + Analista de datos en formación | Bootcamp de Análisis de Datos
 
-**Datos:** Power BI · SQL · Python (aprendiendo)
+Me interesa convertir datos en información útil para mejorar mis decisiones. Vengo de Ingeniería y hoy enriquezco mi profesión mediante limpieza de datos, análisis exploratorio y visualización.
 
-**Calidad y seguridad alimentaria:** FSSC 22000 · BRC · IFS · ISO 9001 · Auditorías · Gestión de no conformidades · Mejora continua
+🔍 Sobre mí
+📚 Ahora: Formándome como 360 Data Analyst en Unicorn Academy --> Aprendiendo:  Python | IA
+📍 Ubicación: España
 
-## 📚 Ahora
+🛠️ Herramientas
+SQL · Excel · Power BI 
 
-Formándome como 360 Data Analyst en Unicorn Academy.
-
-## 📫 Contacto
+📫 Contacto
 
 - [LinkedIn](https://www.linkedin.com/in/julieta-di-meglio)
 - [Email] julietabelendimeglio@gmail.com
